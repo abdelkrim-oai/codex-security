@@ -3,7 +3,7 @@ name: Invoice Desk — full security scan
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '0 12 * * 0'
       timezone: Europe/Paris
 
 permissions:
